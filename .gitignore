@@ -1,0 +1,11 @@
+# SGDK build intermediates
+ViperSGDK/out/release/_deps/
+ViperSGDK/out/release/res/
+ViperSGDK/out/release/src/
+ViperSGDK/out/release/sega.o
+ViperSGDK/out/release/sega.s
+ViperSGDK/out/release/rom_header.o
+ViperSGDK/out/release/symbol.txt
+
+# ZX assembled intermediates
+zx/viper.bin
